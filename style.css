@@ -1,0 +1,106 @@
+:root {
+    --primary-color: #3498db;      /* সুন্দর নীল রঙ */
+    --primary-hover: #2980b9;      /* হোভারের গাঢ় নীল */
+    --danger-color: #e74c3c;       /* ডিলিট বাটনের জন্য লাল রঙ */
+    --danger-hover: #c0392b;       /* ডিলিট বাটনের হোভার */
+    --bg-page: #f7f9fc;            /* পেজের হালকা ব্যাকগ্রাউন্ড */
+    --bg-card: #ffffff;            /* অ্যাপের মূল বক্সের ব্যাকগ্রাউন্ড */
+    --text-color: #2c3e50;         /* টেক্সটের রঙ */
+}
+
+
+body {
+    background-color: var(--bg-page);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.todo-container {
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 450px;
+    }
+    
+    h2 {
+    color: var(--text-color);
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    }
+    
+    .input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#todo-input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+    
+    #todo-input:focus {
+    border-color: var(--primary-color); /* ক্লিক করলে বর্ডার নীল হবে */
+}
+
+#add-btn {
+    padding: 12px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+    
+#add-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+#todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#todo-list li {
+    background-color: #fcfcfc;
+    padding: 10px 15px;
+    border: 1px solid #eaeaea;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between; /* লেখা বামে আর বাটন ডানে পাঠাবে */
+    align-items: center;
+    font-size: 15px;
+    color: var(--text-color);
+}
+
+.delete-btn {
+    background-color: var(--danger-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+    background-color: var(--danger-hover);
+}
